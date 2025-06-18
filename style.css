@@ -1,0 +1,111 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding-top: 20px;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.toolbar {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #ffffff;
+    padding: 10px 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.toolbar label {
+    font-weight: 500;
+    color: #555;
+}
+
+.toolbar input[type="color"] {
+    width: 40px;
+    height: 40px;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    background-color: transparent;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    border-radius: 50%;
+    outline: none;
+    transition: transform 0.2s;
+}
+
+.toolbar input[type="color"]::-webkit-color-swatch-wrapper {
+    padding: 0;
+}
+
+.toolbar input[type="color"]::-webkit-color-swatch {
+    border: 2px solid #ddd;
+    border-radius: 50%;
+}
+
+.toolbar input[type="color"]:hover {
+    transform: scale(1.1);
+}
+
+.toolbar input[type="range"] {
+    cursor: pointer;
+    width: 120px;
+}
+
+#brushSizeValue {
+    min-width: 25px;
+    text-align: center;
+    font-weight: bold;
+    color: #333;
+}
+
+#paintCanvas {
+    border: 1px solid #ccc;
+    background-color: #ffffff;
+    cursor: crosshair;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    touch-action: none; /* Prevents scrolling on touch devices */
+}
+
+.tool-btn {
+    background: #fff;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease-in-out;
+}
+
+.tool-btn img {
+    width: 24px;
+    height: 24px;
+    pointer-events: none;
+}
+
+.tool-btn:hover {
+    background-color: #f0f0f0;
+    border-color: #bbb;
+}
+
+.tool-btn.active {
+    background-color: #e0f7ff;
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+

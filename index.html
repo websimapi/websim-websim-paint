@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Websim Paint</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Websim Paint</h1>
+    <div class="toolbar">
+        <label for="colorPicker">Color:</label>
+        <input type="color" id="colorPicker" value="#000000">
+
+        <label for="brushSize">Brush Size:</label>
+        <input type="range" id="brushSize" min="1" max="100" value="5">
+        <span id="brushSizeValue">5</span>
+
+        <button id="brushBtn" class="tool-btn active"><img src="brush.png" alt="Brush"></button>
+        <button id="eraserBtn" class="tool-btn"><img src="eraser.png" alt="Eraser"></button>
+        <button id="clearBtn" class="tool-btn"><img src="clear.png" alt="Clear Canvas"></button>
+    </div>
+    <canvas id="paintCanvas" width="800" height="600"></canvas>
+    <script src="script.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
+
